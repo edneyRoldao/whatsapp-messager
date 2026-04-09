@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-messager",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -r dist",
+    "start": "npm run build && node dist/main.js",
+    "start:dev": "nodemon",
+    "start:test": "npm run build && node dist/test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "nodemon": "^3.1.14"
+  }
+}

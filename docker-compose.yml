@@ -1,0 +1,6 @@
+services:
+  whatsapp-messager:
+    container_name: whatsappMessager
+    build: .
+    ports:
+      - "3002:3000"
