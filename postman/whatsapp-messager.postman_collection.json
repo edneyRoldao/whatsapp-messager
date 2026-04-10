@@ -60,25 +60,6 @@
           "response": []
         },
         {
-          "name": "Disconnect",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json"
-              }
-            ],
-            "body": {
-              "mode": "raw",
-              "raw": "{}"
-            },
-            "url": "{{baseUrl}}/whatsapp/disconnect",
-            "description": "Destroy client; LocalAuth session folder kept."
-          },
-          "response": []
-        },
-        {
           "name": "Logout",
           "request": {
             "method": "POST",
@@ -93,7 +74,7 @@
               "raw": "{}"
             },
             "url": "{{baseUrl}}/whatsapp/logout",
-            "description": "Logout + destroy; scan QR again to connect."
+            "description": "Full teardown: WA logout (best effort), destroy Puppeteer, delete LocalAuth session. Next POST /connect creates a new client from scratch."
           },
           "response": []
         },

@@ -1,6 +1,12 @@
 services:
   whatsapp-messager:
+    image: whatsapp-messager-img
     container_name: whatsappMessager
     build: .
+    restart: always
     ports:
-      - "3002:3000"
+      - "3000:3000"
+    environment:
+      PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: "true"
+      PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium
+    shm_size: "1gb"

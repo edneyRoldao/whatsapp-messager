@@ -91,19 +91,6 @@ export class WhatsappController {
     }
   };
 
-  disconnect = async (_req: Request, res: Response): Promise<void> => {
-    try {
-      await this.whatsappSession.disconnect();
-      res.status(200).json({
-        success: true,
-        message: "Connection closed (session kept)",
-      });
-    } catch (err) {
-      console.error("disconnect:", err);
-      res.status(500).json({ error: "Failed to disconnect" });
-    }
-  };
-
   logout = async (_req: Request, res: Response): Promise<void> => {
     try {
       await this.whatsappSession.logout();

@@ -16,7 +16,7 @@
     "workbench.statusBar.visible": false,
     "breadcrumbs.enabled": true,
     "workbench.tree.indent": 15,    
-    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontSize": -76,
     "terminal.integrated.fontFamily": "JetBrains Mono",
     "terminal.integrated.mouseWheelZoom": true,
 }
