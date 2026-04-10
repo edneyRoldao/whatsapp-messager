@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp — connect</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>WhatsApp connect</h1>
+
+      <label class="field">
+        <span>API base URL</span>
+        <input
+          id="apiBase"
+          type="url"
+          value="http://localhost:3000"
+          autocomplete="off"
+        />
+      </label>
+
+      <div class="actions">
+        <button type="button" id="btnConnect" class="btn primary">
+          Connect
+        </button>
+        <button type="button" id="btnStop" class="btn" disabled>Stop</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+
+      <div id="qrWrap" class="qr-wrap hidden" aria-live="polite">
+        <p>Scan with WhatsApp (Linked devices):</p>
+        <img id="qrImage" alt="WhatsApp QR code" />
+      </div>
+    </main>
+
+    <script src="connect.js" defer></script>
+  </body>
+</html>
