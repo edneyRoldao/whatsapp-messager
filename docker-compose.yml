@@ -6,7 +6,12 @@ services:
     restart: always
     ports:
       - "3000:3000"
+    networks:
+      - codemize_network
     environment:
       PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: "true"
       PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium
     shm_size: "1gb"
+networks:
+  codemize_network:
+    external: true
